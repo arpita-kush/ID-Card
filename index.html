@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart ID Card Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h1>✦ ID Card Studio</h1>
+        <p>Create your own professional identity card</p>
+    </header>
+
+    <main class="container">
+
+        <!-- FORM SECTION -->
+        <section class="form-section">
+
+            <h2>Enter Your Details</h2>
+
+            <form id="idForm">
+
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Your full name">
+
+                <label>ID Number</label>
+                <input type="text" id="idNumber" placeholder="STU2026001">
+
+                <label>College / Organization</label>
+                <input type="text" id="college" placeholder="Your institution">
+
+                <label>Course / Department</label>
+                <input type="text" id="course" placeholder="B.Tech CSE">
+
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="example@gmail.com">
+
+                <label>Valid Until</label>
+                <input type="date" id="validity">
+
+                <label>Upload Photo</label>
+                <input type="file" id="photo" accept="image/*">
+
+                <label>Choose Theme</label>
+
+                <select id="theme">
+                    <option value="lavender">Lavender Dream</option>
+                    <option value="pink">Pretty Pink</option>
+                    <option value="blue">Ocean Blue</option>
+                    <option value="dark">Midnight Black</option>
+                </select>
+
+                <button type="button" id="resetBtn">
+                    Reset Details
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- PREVIEW SECTION -->
+        <section class="preview-section">
+
+            <h2>Your ID Card Preview</h2>
+
+            <div class="id-card" id="idCard">
+
+                <div class="card-header">
+                    <h3 id="previewCollege">YOUR INSTITUTION</h3>
+                    <p>STUDENT IDENTITY CARD</p>
+                </div>
+
+                <div class="profile">
+                    <img
+                        id="previewPhoto"
+                        src="https://placehold.co/120x120?text=PHOTO"
+                        alt="Profile Photo">
+                </div>
+
+                <div class="details">
+
+                    <h2 id="previewName">YOUR NAME</h2>
+
+                    <p>
+                        <strong>ID:</strong>
+                        <span id="previewId">STU2026001</span>
+                    </p>
+
+                    <p>
+                        <strong>Course:</strong>
+                        <span id="previewCourse">B.Tech CSE</span>
+                    </p>
+
+                    <p>
+                        <strong>Email:</strong>
+                        <span id="previewEmail">example@gmail.com</span>
+                    </p>
+
+                    <p>
+                        <strong>Valid Until:</strong>
+                        <span id="previewValidity">DD/MM/YYYY</span>
+                    </p>
+
+                </div>
+
+                <div class="card-footer">
+                    <p>✦ OFFICIAL IDENTITY ✦</p>
+                </div>
+
+            </div>
+
+            <button type="button" id="downloadBtn">
+                ⬇ Download ID Card
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- DOWNLOAD LIBRARY: MUST LOAD BEFORE script.js -->
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+    <!-- CUSTOM JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
